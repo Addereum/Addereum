@@ -21,7 +21,7 @@ Based in Münsterland, Germany
 
 I'm a developer from Sendenhorst (Münsterland, Germany) who enjoys understanding how things work all the way down to the metal — from writing fast CLI tools in **Rust** and clean web apps in **Next.js / TypeScript** to running my own **DNSSEC cluster**, **Mailcow** mail server, **honeypots**, and **Linux** homelab.
 
-Together with Leon Schubert, I run **[JURO Digital GbR](https://juro-digital.de)** — building software & cloud solutions (**[LUROTEC](https://lurotec.de)**), root & game server hosting, and digital education (**[Internetführerschein.org](https://internetführerschein.org)**).
+Together with Leon Schubert, I run **[JURO Digital GbR](https://juro-digital.de)** — building software, cloud solutions, and reliable hosting infrastructure.
 
 ---
 
